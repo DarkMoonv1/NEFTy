@@ -1,0 +1,101 @@
+{
+  "adjustment_cache": {
+    "file": "D:\\Algo_Trading\\runtime_state\\survivor_adjustment_cache\\adjustments_2026-11-30.json",
+    "source": "YAHOO_REFRESH"
+  },
+  "audit_schema": "survivor_ranker_audit_v1.0",
+  "code_sha256": "ef7a0c48682ead6666d05e710626b9ad104df1306b0c600d4823763d4625e26f",
+  "data_as_of": "2026-11-30",
+  "input_sha256": {
+    "adjustments": "ae5516413a8466fd467343c84ff262f90cc541d7bf4c718be547b171ebe9d5ff",
+    "current_surveillance_matrix": "e46f26b7be67c3f241e21fafc339e560f41c606dd5257fbaf9f52663a0e42ab2",
+    "live_quotes": "c67a17e84c75227206bcef62bae8ac9abd404d953d586a8909a88f6574ce0cf5",
+    "surveillance_series": "4eaf3a3cc4bcde9bf9ceeee076eebada4bda79e80940a23760c2c33a630735dc",
+    "total_return_series": "4eaf3a3cc4bcde9bf9ceeee076eebada4bda79e80940a23760c2c33a630735dc",
+    "ts_completed_bars": "abb2a04ac3d0d959ef9fa9f8f5b9adddd8b04572fadbb557d38c1dafbc71f45c"
+  },
+  "live_overlay": {
+    "feeds_current_rank_and_horizon_fields": true,
+    "feeds_monthly_or_weekly_authority": false,
+    "surveillance_only": true,
+    "symbols_available": [
+      "SPY",
+      "QQQ",
+      "TLT",
+      "GLD",
+      "HYG",
+      "XLE",
+      "TIP",
+      "UUP",
+      "SGOV"
+    ],
+    "symbols_unavailable": []
+  },
+  "non_deterministic_run_metadata": {
+    "generated_at_utc": "2026-11-30T21:15:01.720327+00:00",
+    "output_convention": "Existing timestamped operational archives retained"
+  },
+  "output_files": [
+    {
+      "file": "D:\\Algo_Trading\\runtime_state\\Survivor_2026-11-30_1315_PT.csv",
+      "sha256": "d9ee4633161ca35236398c3f1cb75a4e1754d1155c9aaabde33b2149b12dc66a",
+      "size_bytes": 6918
+    },
+    {
+      "file": "D:\\Algo_Trading\\runtime_state\\Survivor_2026-11-30_1315_PT.xlsx",
+      "sha256": "fb868b07132e9f80df0d92968d1554ffc538cb7e322c86ddd1923a5b7958dea1",
+      "size_bytes": 13257
+    },
+    {
+      "file": "D:\\Algo_Trading\\runtime_state\\Survivor_Weekly_Review_2026-11-30_1315_PT.json",
+      "sha256": "5062b9fdf24bffbbd549b2868676d2ab6c0baf8764aaefe32cc563a87c95a4bc",
+      "size_bytes": 11566
+    }
+  ],
+  "post_checks": {
+    "auto_trade": false,
+    "monthly_selected": [
+      "XLE",
+      "QQQ",
+      "SPY"
+    ],
+    "monthly_targets": {
+      "QQQ": 0.3598781331105691,
+      "SPY": 0.34232744127587356,
+      "XLE": 0.2977944256135574
+    },
+    "symbol_count": 9,
+    "upstream_mutation": false,
+    "weekly_baseline_selected": [
+      "XLE",
+      "QQQ",
+      "SPY"
+    ]
+  },
+  "settings": {
+    "baseline_month": "2026-11",
+    "build_id": "SURVIVOR_MOMENTUM_RANKER_V1_7_LIVE_SURVEILLANCE_20261007",
+    "daily_cutoff": "16:15 America/New_York",
+    "p7_max_tilt": 0.5,
+    "required_observations": 2,
+    "reserve": "SGOV",
+    "risky_universe": [
+      "SPY",
+      "QQQ",
+      "TLT",
+      "GLD",
+      "HYG",
+      "XLE",
+      "TIP",
+      "UUP"
+    ],
+    "rolling_12_1_offsets": [
+      21,
+      252
+    ],
+    "short_horizon_gate": false,
+    "slots": 3,
+    "weekly_review_weekday": 4
+  },
+  "settings_sha256": "e0178e0ede8efeef87a6bb17a6643fa7345b32145e366bf3f184cf3acd04ec84"
+}
