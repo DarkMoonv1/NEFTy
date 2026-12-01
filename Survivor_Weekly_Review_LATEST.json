@@ -18,27 +18,27 @@
   "cleared_changes": [],
   "completed_daily_bar_rule": "Today's bar admitted after 16:15 America/New_York",
   "current_shadow": {
-    "date": "2026-11-30",
-    "rank_3_4_gap": 0.08033120043013042,
+    "date": "2026-12-01",
+    "rank_3_4_gap": 0.054657449009063885,
     "ranks": {
-      "GLD": 7,
+      "GLD": 8,
       "HYG": 5,
       "QQQ": 2,
       "SPY": 3,
       "TIP": 6,
-      "TLT": 8,
+      "TLT": 7,
       "UUP": 4,
       "XLE": 1
     },
     "scores": {
-      "GLD": -0.03797765713092505,
-      "HYG": 0.011276538878037146,
-      "QQQ": 0.170008400871124,
-      "SPY": 0.14415651857972356,
-      "TIP": -0.006884954553231126,
-      "TLT": -0.06263191668230128,
-      "UUP": 0.06382531814959314,
-      "XLE": 0.5830882262768409
+      "GLD": -0.08275755388264416,
+      "HYG": 0.008822468185477161,
+      "QQQ": 0.12028151942536325,
+      "SPY": 0.11777057043728023,
+      "TIP": -0.002315696755262331,
+      "TLT": -0.05411855941445609,
+      "UUP": 0.06311312142821635,
+      "XLE": 0.592226570182744
     },
     "selected": [
       "XLE",
@@ -46,12 +46,12 @@
       "SPY"
     ],
     "targets": {
-      "QQQ": 0.3504568570960698,
-      "SPY": 0.3436763810304716,
-      "XLE": 0.30586676187345857
+      "QQQ": 0.344129002093153,
+      "SPY": 0.34346672922173693,
+      "XLE": 0.31240426868511
     }
   },
-  "data_as_of": "2026-11-30",
+  "data_as_of": "2026-12-01",
   "exported_official_effective_month": "2026-12",
   "exported_official_targets": {
     "QQQ": 0.344129002093153,
@@ -66,7 +66,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m -9.9%, 3m -18.7%, 6m -19.2%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m -7.1%, 3m -16.7%, 6m -19.7%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -75,7 +75,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m -0.7%, 3m -2.5%, 6m -1.6%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m -1.0%, 3m -2.7%, 6m -2.2%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -84,7 +84,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m -8.0%, 3m -8.1%, 6m -11.2%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m -3.0%, 3m -5.2%, 6m -10.0%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -93,7 +93,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m +0.3%, 3m +1.0%, 6m +1.9%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m +0.0%, 3m +0.6%, 6m +1.5%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -102,7 +102,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m -4.7%, 3m -4.2%, 6m -2.9%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m -2.2%, 3m -2.8%, 6m -2.2%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -111,7 +111,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m -0.6%, 3m -0.9%, 6m -2.1%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m -2.1%, 3m -2.2%, 6m -3.4%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -120,7 +120,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m +0.4%, 3m -0.0%, 6m -2.7%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m -2.0%, 3m -1.6%, 6m -4.9%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -129,7 +129,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m +2.7%, 3m +6.1%, 6m +7.5%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m +3.1%, 3m +6.0%, 6m +7.7%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -138,7 +138,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m -9.4%, 3m -2.1%, 6m +10.0%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m -9.9%, 3m -2.0%, 6m +10.3%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
@@ -173,10 +173,10 @@
       "scores": {
         "GLD": -0.017285834561144964,
         "HYG": 0.012407496876801094,
-        "QQQ": 0.19729233649629796,
+        "QQQ": 0.19729221591577795,
         "SPY": 0.15647268744544163,
-        "TIP": -0.006425952063338292,
-        "TLT": -0.06425382500268861,
+        "TIP": -0.006426023049975305,
+        "TLT": -0.06425390783480855,
         "UUP": 0.0615496807843392,
         "XLE": 0.588843193476466
       },
@@ -186,9 +186,9 @@
         "SPY"
       ],
       "targets": {
-        "QQQ": 0.3537537737945796,
-        "SPY": 0.34325171681693656,
-        "XLE": 0.3029945093884839
+        "QQQ": 0.35375375374615325,
+        "SPY": 0.3432517274655972,
+        "XLE": 0.30299451878824957
       }
     }
   ]
