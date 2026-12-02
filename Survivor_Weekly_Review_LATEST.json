@@ -102,7 +102,7 @@
       "change": "PENDING_FIRST_REVIEW",
       "observations": 0,
       "persistence": "PENDING_FIRST_REVIEW",
-      "short_horizon_context": "CONTEXT ONLY; 1m -2.2%, 3m -2.8%, 6m -2.2%. No mechanical gate.",
+      "short_horizon_context": "CONTEXT ONLY; 1m -2.2%, 3m -2.7%, 6m -2.2%. No mechanical gate.",
       "status": "HOLD",
       "still_in_daily_shadow": null,
       "summary": "No completed weekly review in this month; retain monthly authority."
